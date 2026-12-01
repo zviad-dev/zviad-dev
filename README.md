@@ -20,7 +20,7 @@
 Привет, меня зовут Звиад, я работаю инженером по тестированию в маркетплейсе. Изучаю Python, JS (React) и ещё несколько интересных технологий.
 <br />
 
-<img align="right" alt="GIF" src="https://www.behance.net/gallery/85600937/GIF-Collection-1/modules/495575421" width="400" height="400" />  
+<img align="right" alt="GIF" src="https://habrastorage.org/r/w1560/webt/pc/yj/0u/pcyj0uly_sdna63fl0kcwhb2fk4.png" width="400" height="400" />  
   
 **Языки и технологии:**  
 
